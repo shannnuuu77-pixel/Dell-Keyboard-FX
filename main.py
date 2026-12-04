@@ -145,7 +145,7 @@ class KeyboardFX:
                 x = x0 + ci * (key_w + gap)
                 y = y0 + ri * (key_h + row_gap)
                 item = c.create_rectangle(x, y, x + key_w, y + key_h,
-                                          radius=5, fill=KEY_OFF,
+                                          fill=KEY_OFF,
                                           outline="#39434e", width=1)
                 label = c.create_text(x + key_w / 2, y + key_h / 2,
                                       text=char, fill="#aeb9c5",
